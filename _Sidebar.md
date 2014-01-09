@@ -1,6 +1,6 @@
 __Table of Contents__
 
 - [[Home]]
-- [[Getting Started]]
 - [[Commands]]
+- [[User Settings]]
 - [[Tracing and Diagnostics]]

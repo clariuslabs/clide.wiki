@@ -1,5 +1,31 @@
-<!-- --- title: Overview -->
-
 Clide is an intuitive API to automate and extend Visual Studio.
 
-Read our [[Getting Started]] guide to get up to speed quickly.
+## Installing
+
+Clide is distributed as a [NuGet][1] package and can be installed from Visual Studio by searching for the "Clide" package or running the following command from the Package Manager Console:
+
+	install-package Clide
+
+Once installed, your project will get an assembly reference to Clide.dll and that's all you need.
+
+In your package class static constructor, add the following line:
+
+	LocalResolver.Initialize(Path.GetDirectoryName(typeof(MyPackage).Assembly.Location));
+
+This allows Clide to ensure your package will get at least the version of Clide it was built with (or a greater version if deployed by another extension). But it will never get an older version deployed by another extension, if present.
+
+Finally, in your [package Initialize][2] method:
+
+	IDevEnv devEnv = Host.Initialize(this);
+
+The [IDevEnv][3] interface is a usability entry point for discovering the functionality exposed by Clide.
+
+You can create [[Commands]], setup [[Tracing and Diagnostics]], create [[User Settings]] with their corresponding tools options page.
+
+
+
+
+
+  [1]: http://www.nuget.org/packages/clide
+  [2]: http://msdn.microsoft.com/en-us/library/microsoft.visualstudio.shell.package.initialize.aspx
+  [3]: http://www.nudoq.org/#!/Packages/Clide/Clide/IDevEnv
