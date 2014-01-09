@@ -4,4 +4,4 @@ This project is sponsored by Clarius Labs
 
 
   [1]: http://clariuslabs.github.io/
-  [2]: https://github.com/clariuslabs/clide/wiki/media/clariuslabs.png (Clarius Labs Logo)
+  [2]: https://clariuslabs.github.io/media/clariuslabs.png (Clarius Labs Logo)
