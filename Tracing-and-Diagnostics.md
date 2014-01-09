@@ -1,6 +1,6 @@
 Clide provides built-in tracing with support for writing to the Visual Studio output window automatically. It's based on the [Tracer][1] package, which is embedded in Clide and configured to run with the [System.Diagnostics][2] implementation.
 
-To set up tracing, you only need to add your [TraceListener][3] implementation to Clide's trace manager:
+To set up tracing, you only need to add your [TraceListener][3] implementation to Clide's tracer manager:
 
 ```csharp
 var fileListener = new TextWriterTraceListener(@"C:\Temp\log.txt");
@@ -39,6 +39,8 @@ public class MyCommand : ICommandExtension
 
 ```	
 
+> Tracer supports [hierarchical tracing and configuration][7].
+
 ## Output Window Tracing
 
 Another common setup for extensions is to trace certain messages to an output window pane. Clide provides access to output window traces in the form of a [TextWriter][3] that can be retrieved directly from the [IDevEnv][4] interface:
@@ -70,3 +72,4 @@ You can learn more about tracing by reading the [Tracer wiki][6].
   [4]: http://www.nudoq.org/#!/Packages/Clide/Clide/IDevEnv
   [5]: https://github.com/clariuslabs/tracer/wiki/Activity-Tracing
   [6]: https://github.com/clariuslabs/tracer/wiki
+  [7]: https://github.com/clariuslabs/tracer/wiki/Hierarchical-Tracing
