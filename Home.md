@@ -20,8 +20,7 @@ Finally, in your [package Initialize][2] method:
 
 The [IDevEnv][3] interface is a usability entry point for discovering the functionality exposed by Clide.
 
-You can create [[Commands]], setup [[Tracing and Diagnostics]], create [[User Settings]] with their corresponding tools options page.
-
+You can create [[Commands]], setup [[Tracing and Diagnostics]], create [[User Settings]] with their corresponding tools options page. All of Clide components leverage a common [[Composition]] functionality, making your code loosely coupled and easily testable.
 
 
 
