@@ -5,4 +5,4 @@ This project is sponsored by Clarius Labs
 
 
   [1]: http://github.com/clariuslabs
-  [2]: /media/clariuslabs.png (Clarius Labs Logo)
+  [2]: media/clariuslabs.png (Clarius Labs Logo)
