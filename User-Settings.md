@@ -67,7 +67,7 @@ public class ServerSettingsPage : OptionsPage<ServerSettingsView, ServerSettings
 
 With this class in place and nothing else, you will get the following fully working settings editing experience:
 
-![Sample Tools Options](https://github.com/clariuslabs/clide/wiki/media/tools-options.png)
+![Sample Tools Options](media/tools-options.png)
 
 
   [1]: http://msdn.microsoft.com/en-us/library/dd901590(v=vs.95).aspx
