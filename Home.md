@@ -1,4 +1,4 @@
-# Overview
+## Overview
 
 Clide is an intuitive API to automate and extend Visual Studio.
 
