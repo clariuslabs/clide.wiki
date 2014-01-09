@@ -1,4 +1,3 @@
-----
 This project is sponsored by Clarius Labs
 
 [![Clarius Labs][2]][1]
