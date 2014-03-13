@@ -5,3 +5,7 @@ __Table of Contents__
 - [[Commands]]
 - [[User Settings]]
 - [[Tracing and Diagnostics]]
+-----
+- [How To Code Samples][1]
+
+  [1]: https://github.com/clariuslabs/clide/blob/master/Src/IntegrationTests/HowTo/HowTo.md

@@ -22,9 +22,10 @@ The [IDevEnv][3] interface is a usability entry point for discovering the functi
 
 You can create [[Commands]], setup [[Tracing and Diagnostics]], create [[User Settings]] with their corresponding tools options page. All of Clide components leverage a common [[Composition]] functionality, making your code loosely coupled and easily testable.
 
-
+Take a look at the available [how to][4] code samples too.
 
 
   [1]: http://www.nuget.org/packages/clide
   [2]: http://msdn.microsoft.com/en-us/library/microsoft.visualstudio.shell.package.initialize.aspx
   [3]: http://www.nudoq.org/#!/Packages/Clide/Clide/IDevEnv
+  [4]: https://github.com/clariuslabs/clide/blob/master/Src/IntegrationTests/HowTo/HowTo.md
