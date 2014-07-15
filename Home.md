@@ -20,7 +20,7 @@ Then, in your [package Initialize][2] method:
 
 The [IDevEnv][3] interface is a usability entry point for discovering the functionality exposed by Clide.
 
-Finally, edit your .vsixmanifest file, add the following node under the Content node:
+Finally, edit your .vsixmanifest file, and add the following node under the Content node:
 
 	<CustomExtension Type="ClideComponent">|%CurrentProject%|</CustomExtension>
 
