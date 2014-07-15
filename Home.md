@@ -14,11 +14,17 @@ In your package class static constructor, add the following line:
 
 This allows Clide to ensure your package will get at least the version of Clide it was built with (or a greater version if deployed by another extension). But it will never get an older version deployed by another extension, if present.
 
-Finally, in your [package Initialize][2] method:
+Then, in your [package Initialize][2] method:
 
 	IDevEnv devEnv = Host.Initialize(this);
 
 The [IDevEnv][3] interface is a usability entry point for discovering the functionality exposed by Clide.
+
+Finally, edit your .vsixmanifest file, add the following node under the Content node:
+
+	<CustomExtension Type="ClideComponent">|%CurrentProject%|</CustomExtension>
+
+Add a similar line for every assembly in your extension that is using Clide's common [[Composition]] functionality (meaning, has classes which are decorated with the [Component] attribute).
 
 You can create [[Commands]], setup [[Tracing and Diagnostics]], create [[User Settings]] with their corresponding tools options page. All of Clide components leverage a common [[Composition]] functionality, making your code loosely coupled and easily testable.
 
